@@ -1,0 +1,8 @@
+Model,Variasi,Seed,F1 val,F1 uji,Selisih F1 uji vs utama
+BiLSTM,Utama (text_clean + class weight),3,0.5994 ± 0.0043,0.5713 ± 0.0106,+0.0000
+BiLSTM,text_basic,3,0.5971 ± 0.0258,0.5742 ± 0.0209,+0.0029
+BiLSTM,Tanpa class weight,3,0.6107 ± 0.0043,0.5721 ± 0.0102,+0.0009
+IndoBERT,"Utama (text_clean + class weight), seed 42",1,0.6853 ± 0.0000,0.6636 ± 0.0000,+0.0000
+IndoBERT,text_basic,1,0.6706 ± 0.0000,0.6795 ± 0.0000,+0.0159
+IndoBERT,Tanpa class weight,1,0.6907 ± 0.0000,0.6532 ± 0.0000,-0.0104
+IndoBERT,Encoder dibekukan (tanpa fine-tuning),1,0.5459 ± 0.0000,0.5461 ± 0.0000,-0.1175

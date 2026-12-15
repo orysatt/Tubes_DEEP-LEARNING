@@ -1,0 +1,7 @@
+Model,Seed,Epoch terbaik,F1 val,accuracy,precision,recall,f1,Inferensi (ms)
+Baseline (BiLSTM),42,6,0.6043,0.5995,0.5623,0.5604,0.5611,2.48
+Baseline (BiLSTM),123,8,0.5971,0.6162,0.5817,0.5652,0.5703,4.03
+Baseline (BiLSTM),2024,4,0.5967,0.6149,0.5813,0.5973,0.5824,4.76
+Usulan (IndoBERT),42,2,0.6853,0.6958,0.6632,0.6702,0.6636,13.79
+Usulan (IndoBERT),123,5,0.6667,0.6778,0.6448,0.6468,0.6455,15.29
+Usulan (IndoBERT),2024,3,0.688,0.6791,0.6518,0.6455,0.6445,16.32

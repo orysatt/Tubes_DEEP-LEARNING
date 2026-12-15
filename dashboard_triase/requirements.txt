@@ -1,0 +1,8 @@
+--extra-index-url https://download.pytorch.org/whl/cpu
+streamlit>=1.50
+pandas
+openpyxl
+torch
+keras==3.15.1
+transformers>=5.0
+lime
